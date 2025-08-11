@@ -1,0 +1,116 @@
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "test-bot-01", "timestamp": 1753814584.620302, "status": "ignored - bot mismatch"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": 1753814734.715929, "status": "ignored - bot mismatch"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "RSI-v1", "timestamp": 1753815074.958276, "status": "ignored - already open"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": 1753815095.8176582, "status": "ignored - bot mismatch"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "RSI-v1", "timestamp": 1753815170.822577, "status": "buy", "volume": "11.463242", "price": "4.31815000", "response": {"error": [], "result": {"txid": ["OCYMUF-UXVDQ-2NN7HZ"], "descr": {"order": "buy 11.46324200 XRPCAD @ market"}}}}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": 1753815224.273886, "status": "ignored - bot mismatch"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "RSI-v1", "timestamp": 1753815270.765167, "status": "sell", "volume": "11.553214", "price": "4.32780000", "response": {"error": [], "result": {"txid": ["OTGHUU-VMHGU-G6ZO3C"], "descr": {"order": "sell 11.55321400 XRPCAD @ market"}}}}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "RSI-v1", "timestamp": 1753838973.84925, "status": "insufficient funds"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "RSI-v1", "timestamp": 1753839135.23379, "status": "insufficient funds"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "RSI-v1", "timestamp": "2025-07-29 21:40:20 EDT", "status": "buy", "volume": "11.56739", "price": "4.31169", "response": {"error": [], "result": {"txid": ["OH5SEC-LPHME-5B7FKP"], "descr": {"order": "buy 11.56739000 XRPCAD @ market"}}}}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "RSI-v1", "timestamp": "2025-07-29 21:40:37 EDT", "status": "sell", "volume": "107.018978", "price": "4.31161", "response": {"error": [], "result": {"txid": ["OG65Z4-RBLNO-JFAUXF"], "descr": {"order": "sell 107.01897800 XRPCAD @ market"}}}}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "RSI-v1", "timestamp": "2025-07-29 21:52:20 EDT", "status": "buy", "volume": "11.522467", "price": "4.3285", "response": {"error": [], "result": {"txid": ["OMLUBK-JPV2V-4VQZUN"], "descr": {"order": "buy 11.52246700 XRPCAD @ market"}}}}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "RSI-v1", "timestamp": "2025-07-29 21:53:02 EDT", "status": "sell", "volume": "11.522467", "price": "4.32177", "response": {"error": [], "result": {"txid": ["OPDCLZ-Y6QU3-KUI3GG"], "descr": {"order": "sell 11.52246700 XRPCAD @ market"}}}}
+{"timestamp": "2025-07-30 07:01:00 EDT", "status": "error - missing required fields", "raw_data": {"webhook_secret": "Macalaca1!", "action": "EXIT", "symbol": "XRPCAD", "strategy": "MACD"}}
+{"timestamp": "2025-07-30 07:01:00 EDT", "status": "error - missing required fields", "raw_data": {"webhook_secret": "Macalaca1!", "action": "EXIT", "symbol": "XRPCAD", "strategy": "MACD"}}
+{"timestamp": "2025-07-30 08:00:25 EDT", "status": "error - missing required fields", "raw_data": {"webhook_secret": "Macalaca1!", "action": "EXIT", "symbol": "XRPCAD", "strategy": "MACD"}}
+{"timestamp": "2025-07-30 08:00:25 EDT", "status": "error - missing required fields", "raw_data": {"webhook_secret": "Macalaca1!", "action": "EXIT", "symbol": "XRPCAD", "strategy": "MACD"}}
+{"timestamp": "2025-07-30 10:12:00 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:12:05 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:12:11 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:12:16 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:23:00 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:23:05 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:23:11 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:23:16 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:26:00 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:26:05 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:26:10 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"timestamp": "2025-07-30 10:26:15 EDT", "status": "exception", "error": "415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'."}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": "2025-07-30 11:00:59 EDT", "status": "ignored - no open position"}
+{"symbol": "ETHCAD", "action": "ENTER-LONG", "bot_id": "MACD-v1", "timestamp": "2025-07-30 11:01:00 EDT", "status": "buy", "volume": "0.00946", "price": "5271.99", "response": {"error": [], "result": {"txid": ["OTKLGJ-3NE5C-EOOJ6S"], "descr": {"order": "buy 0.00946000 ETHCAD @ market"}}}}
+{"symbol": "BTCCAD", "action": "ENTER-SHORT", "bot_id": "MACD-v1", "timestamp": "2025-07-30 15:00:02 EDT", "status": "error - unsupported action"}
+{"symbol": "BTCCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": "2025-07-30 15:00:05 EDT", "status": "ignored - no open position"}
+{"symbol": "XRPCAD", "action": "ENTER-SHORT", "bot_id": "MACD-v1", "timestamp": "2025-07-30 15:00:10 EDT", "status": "error - unsupported action"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": "2025-07-30 15:00:19 EDT", "status": "ignored - no open position"}
+{"timestamp": "2025-07-30 15:00:22 EDT", "status": "exception", "error": "('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": "2025-07-30 15:00:28 EDT", "status": "sell", "volume": "0.00946", "price": "5160.0", "response": {"error": [], "result": {"txid": ["OL5FRE-3ONVX-PMTKWS"], "descr": {"order": "sell 0.00946000 ETHCAD @ market"}}}}
+{"symbol": "ETHCAD", "action": "EXIT-SHORT", "bot_id": "RSI-v1", "timestamp": "2025-08-01 11:30:07 ", "status": "ignored - no short to exit"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "testbot1", "timestamp": "2025-08-01 14:32:58 ", "status": "buy"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "testbot1", "timestamp": "2025-08-01 14:47:47 ", "status": "ignored - no long to exit"}
+{"symbol": "BTCCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": "2025-08-01 15:00:03 ", "status": "ignored - no long to exit"}
+{"symbol": "XRPCAD", "action": "EXIT-SHORT", "bot_id": "MACD-v1", "timestamp": "2025-08-04 10:01:00 ", "status": "ignored - no short to exit"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": "2025-08-04 10:01:00 ", "status": "ignored - no long to exit"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "MACD-v1", "timestamp": "2025-08-04 10:01:00 ", "status": "buy"}
+{"symbol": null, "action": "REBALANCE", "bot_id": "N/A", "timestamp": "2025-08-04 14:29:20 ", "status": "portfolio rebalanced"}
+{"symbol": null, "action": "REBALANCE", "bot_id": "N/A", "timestamp": "2025-08-04 14:45:36 ", "status": "portfolio rebalanced", "new_allocations": {"XRPCAD": 700.0, "ETHCAD": 200.0, "BTCCAD": 100.0}}
+{"symbol": null, "action": "REBALANCE", "bot_id": "N/A", "timestamp": "2025-08-04 14:52:16 ", "status": "portfolio rebalanced", "new_allocations": {"XRPCAD": 700.0, "ETHCAD": 200.0, "BTCCAD": 100.0}}
+{"symbol": null, "action": "REBALANCE", "bot_id": "N/A", "timestamp": "2025-08-04 15:01:24 ", "status": "portfolio rebalanced", "new_allocations": {"XRPCAD": 700.0, "ETHCAD": 200.0, "BTCCAD": 100.0}}
+{"symbol": null, "action": "REBALANCE", "bot_id": "N/A", "timestamp": "2025-08-04 15:04:00 ", "status": "portfolio rebalanced", "new_allocations": {"XRPCAD": 700.0, "ETHCAD": 200.0, "BTCCAD": 100.0}}
+{"symbol": null, "action": "REBALANCE", "bot_id": "N/A", "timestamp": "2025-08-04 15:08:09 ", "status": "portfolio rebalanced", "new_allocations": {"XRPCAD": 700.0, "ETHCAD": 200.0, "BTCCAD": 100.0}}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 15:25:42 ", "status": "ignored - already in position"}
+{"symbol": "BTCCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 15:29:21 ", "status": "buy"}
+{"symbol": "BTCCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 21:38:19 ", "status": "ignored - already in position"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 22:33:37 ", "status": "ignored - already in position"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 22:34:22 ", "status": "sell"}
+{"symbol": "BTCCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 22:35:11 ", "status": "sell"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 22:36:33 ", "status": "buy"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 23:08:59 ", "status": "ignored - already in position"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 23:10:25 ", "status": "error placing sell order"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 23:19:39 ", "status": "error placing sell order"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 23:20:25 ", "status": "error placing sell order"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 23:23:33 ", "status": "error placing sell order"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-04 23:31:04 ", "status": "sell"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 06:29:09 ", "status": "buy"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 06:29:57 ", "status": "sell"}
+{"symbol": "ETHCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 06:48:32 ", "status": "buy"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 06:49:15 ", "status": "error placing sell order"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 06:49:52 ", "status": "sell"}
+{"symbol": "ETHCAD", "action": "ENTER-LONG", "bot_id": "MACD-v1", "timestamp": "2025-08-06 08:09:00 ", "status": "error placing buy order"}
+{"symbol": "ETHCAD", "action": "ENTER-LONG", "bot_id": "MACD-v1", "timestamp": "2025-08-06 08:11:00 ", "status": "error placing buy order"}
+{"symbol": "ETHCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 08:15:00 ", "status": "error placing buy order"}
+{"symbol": "BTCCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 09:00:04 ", "status": "ignored - no long to exit"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 09:01:00 ", "status": "ignored - no long to exit"}
+{"symbol": "BTCCAD", "action": "EXIT-SHORT", "bot_id": "N/A", "timestamp": "2025-08-06 10:00:13 ", "status": "shorts disabled"}
+{"symbol": "XRPCAD", "action": "EXIT-SHORT", "bot_id": "N/A", "timestamp": "2025-08-06 10:00:59 ", "status": "shorts disabled"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 10:19:54 ", "status": "ignored - no long to exit"}
+{"symbol": "ETHCAD", "action": "EXIT-SHORT", "bot_id": "N/A", "timestamp": "2025-08-06 11:00:18 ", "status": "shorts disabled"}
+{"symbol": "BTCCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 11:00:57 ", "status": "buy"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 11:01:00 ", "status": "buy"}
+{"symbol": "ETHCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 12:00:22 ", "status": "buy"}
+{"symbol": "BTCCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 14:00:01 ", "status": "ignored - already in position"}
+{"symbol": "ETHCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-06 14:01:00 ", "status": "ignored - already in position"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-07 06:24:34 ", "status": "ignored - already in position"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-07 16:07:34 ", "status": "ignored - already in position"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-07 16:12:31 ", "status": "ignored - already in position"}
+{"symbol": "BTCCAD", "action": "ENTER-SHORT", "bot_id": "RSI-v1", "timestamp": "2025-08-07 17:02:16 ", "status": "shorts disabled"}
+{"symbol": "BTCCAD", "action": "EXIT-LONG", "bot_id": "RSI-v1", "timestamp": "2025-08-07 17:02:16 ", "status": "sell"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-07 22:21:23 ", "status": "exception", "error": "name 'save_open_positions' is not defined"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-07 22:23:12 ", "status": "buy"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-07 22:43:58 ", "status": "exception", "error": "name 'remove_open_position' is not defined"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-07 22:47:35 ", "status": "ignored - already in position for this bot"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-07 22:52:22 ", "status": "sell"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": "2025-08-08 07:01:00 ", "status": "ignored - no long to exit for this bot"}
+{"symbol": "XRPCAD", "action": "ENTER-SHORT", "bot_id": "MACD-v1", "timestamp": "2025-08-08 07:01:00 ", "status": "shorts disabled"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "BOLL-v1", "timestamp": "2025-08-08 07:55:49 ", "status": "buy"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "BOLL-v1", "timestamp": "2025-08-08 07:56:26 ", "status": "sell"}
+{"symbol": "XRPCAD", "action": "ENTER-SHORT", "bot_id": "RSI-v1", "timestamp": "2025-08-08 07:57:47 ", "status": "shorts disabled"}
+{"symbol": "BTCCAD", "action": "EXIT-SHORT", "bot_id": "BOLL-v1", "timestamp": "2025-08-08 08:00:12 ", "status": "shorts disabled"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-08 08:19:05 ", "status": "ignored - no long to exit for this bot"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-08 08:20:01 ", "status": "ignored - no long to exit for this bot"}
+{"symbol": "ETHCAD", "action": "ENTER-LONG", "bot_id": "BOLL-v1", "timestamp": "2025-08-08 10:05:34 ", "status": "buy"}
+{"symbol": "BTCCAD", "action": "ENTER-SHORT", "bot_id": "BOLL-v1", "timestamp": "2025-08-08 12:00:14 ", "status": "error placing short sell order"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": "2025-08-08 12:00:16 ", "status": "ignored - no long to exit for this bot"}
+{"symbol": "ETHCAD", "action": "ENTER-SHORT", "bot_id": "MACD-v1", "timestamp": "2025-08-08 12:00:16 ", "status": "error placing short sell order"}
+{"symbol": "ETHCAD", "action": "EXIT-SHORT", "bot_id": "MACD-v1", "timestamp": "2025-08-08 13:00:34 ", "status": "ignored - no short to exit for this bot"}
+{"symbol": "ETHCAD", "action": "ENTER-LONG", "bot_id": "MACD-v1", "timestamp": "2025-08-08 13:00:35 ", "status": "buy"}
+{"symbol": "ETHCAD", "action": "ENTER-LONG", "bot_id": "BOLL-v1", "timestamp": "2025-08-08 14:00:09 ", "status": "buy"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "MACD-v1", "timestamp": "2025-08-08 20:00:42 ", "status": "sell"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-10 08:10:32 ", "status": "buy"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-10 08:10:54 ", "status": "sell"}
+{"symbol": "XRPCAD", "action": "ENTER-LONG", "bot_id": "N/A", "timestamp": "2025-08-10 10:50:05 ", "status": "buy"}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "status": "ignored - cooldown", "timestamp": "2025-08-10 10:50:33 "}
+{"symbol": "XRPCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-10 10:50:42 ", "status": "sell"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-10 10:56:20 ", "status": "sell"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-10 10:56:36 ", "status": "ignored - no long to exit for this bot"}
+{"symbol": "ETHCAD", "action": "EXIT-LONG", "bot_id": "N/A", "timestamp": "2025-08-10 10:57:00 ", "status": "ignored - no long to exit for this bot"}

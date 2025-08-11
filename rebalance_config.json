@@ -1,0 +1,14 @@
+{
+  "rebalance_allocation": {
+    "XRPCAD": 0.7,
+    "BTCCAD": 0.2,
+    "ETHCAD": 0.1
+  },
+  "rebalance_frequency_hours": 24,
+  "min_order_size": {
+    "XRPCAD": 10,
+    "BTCCAD": 0.0002,
+    "ETHCAD": 0.002
+  }
+}
+
